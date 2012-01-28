@@ -43,13 +43,13 @@ For advanced usage, see output of --help option:
 
 If you need to analyze a group of packages then you can create an XML-descriptor of this group (<code style="border: dashed 1px gray; background-color: #f0f0f0;">OLD.xml</code> file):
 
-    <version>
-        2.24.1
-    </version>
-  
-  <group>
-      libglib
-  </group>
+  <version><br/>
+      2.24.1<br/>
+  </version><br/>
+  <br/>
+  <group><br/>
+      libglib<br/>
+  </group><br/>
   
   <packages>
       libglib2.0-devel-2.24.1-1mdv2010.1.i586.rpm
