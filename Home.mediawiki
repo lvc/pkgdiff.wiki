@@ -26,6 +26,7 @@ Suggests:
 
 == Installation ==
 The tool is '''ready-to-use''' after extracting the archive. You can also use a '''Makefile''' to install the tool into the system:
+  cd pkgdiff-x.y.z/
   sudo perl Makefile.pl --install --prefix=PREFIX [/usr, /usr/local]
 
 This command will install a  <code style="border: dashed 1px gray; background-color: #f0f0f0;">pkgdiff</code>  program to the <code style="border: dashed 1px gray; background-color: #f0f0f0;">PREFIX/bin</code> system directory and private modules into the <code style="border: dashed 1px gray; background-color: #f0f0f0;">PREFIX/share</code>.
@@ -43,13 +44,13 @@ For advanced usage, see output of --help option:
 
 If you need to analyze a group of packages then you can create an XML-descriptor of this group (<code style="border: dashed 1px gray; background-color: #f0f0f0;">OLD.xml</code> file):
 
-  <version><br/>
-      2.24.1<br/>
-  </version><br/>
-  <br/>
-  <group><br/>
-      libglib<br/>
-  </group><br/>
+  <version>
+      2.24.1
+  </version>
+  
+  <group>
+      libglib
+  </group>
   
   <packages>
       libglib2.0-devel-2.24.1-1mdv2010.1.i586.rpm
