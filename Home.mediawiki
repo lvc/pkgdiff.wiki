@@ -47,6 +47,7 @@ If you need to analyze a group of packages then you can create an XML-descriptor
       2.24.1
   </version>
   
+  
   <group>
       libglib
   </group>
