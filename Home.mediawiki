@@ -42,20 +42,19 @@ For advanced usage, see output of --help option:
   pkgdiff --help
 
 If you need to analyze a group of packages then you can create an XML-descriptor of this group (<code style="border: dashed 1px gray; background-color: #f0f0f0;">OLD.xml</code> file):
-<pre>
-<version>
-    2.24.1
-</version>
 
-<group>
-    libglib
-</group>
-
-<packages>
-    libglib2.0-devel-2.24.1-1mdv2010.1.i586.rpm
-    libglib2.0_0-2.24.1-1mdv2010.1.i586.rpm
-</packages>
-</pre>
+  <version>
+      2.24.1
+  </version>
+  
+  <group>
+      libglib
+  </group>
+  
+  <packages>
+      libglib2.0-devel-2.24.1-1mdv2010.1.i586.rpm
+      libglib2.0_0-2.24.1-1mdv2010.1.i586.rpm
+  </packages>
 
 And then pass XML-descriptors of old and new versions of a group to the tool:
   pkgdiff -old OLD.xml -new NEW.xml
