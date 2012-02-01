@@ -3,7 +3,9 @@
 Package Changes Analyzer (pkgdiff) is a tool for analyzing changes in Linux software packages (RPM, DEB, TAR.GZ, etc). The tool is intended for Linux maintainers who are interested in ensuring compatibility of old and new versions of packages.
 
 == Downloads ==
-The latest release can be downloaded from [https://github.com/pkgdiff/pkgdiff/downloads this page].
+All releases can be downloaded from [https://github.com/pkgdiff/pkgdiff/downloads this page].
+
+Latest release: [https://github.com/downloads/pkgdiff/pkgdiff/pkgdiff-1.0.1.tar.gz pkgdiff-1.0.1.tar.gz]
 
 Read-only access to the latest development version:
     git clone git://github.com/pkgdiff/pkgdiff
@@ -18,6 +20,7 @@ GNU/Linux, FreeBSD
 == System Requirements ==
 * [http://www.perl.org/ Perl 5] (5.8-5.14)
 * [http://www.gnu.org/software/wdiff/ GNU Wdiff]
+* [http://www.gnu.org/software/gawk/ GNU Awk]
 * [http://www.gnu.org/software/binutils/ GNU Binutils] (readelf)
 * [http://rpm.org/ RPM] (rpm2cpio, rpm) for analysis of RPM packages
 * [http://packages.debian.org/squeeze/dpkg DPKG] (dpkg-deb, dpkg) for analysis of DEB packages
