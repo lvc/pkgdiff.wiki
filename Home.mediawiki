@@ -84,6 +84,6 @@ pkgdiff_reports/gstreamer/0.10.23-i486-1_to_0.10.32-i486-1/[http://pkgdiff.githu
 Please post your bug reports, feature requests and questions to the [https://github.com/pkgdiff/pkgdiff/issues issue tracker].
 
 == Maintainers ==
-The tool is developed by the [http://www.rosalinux.org/ ROSA Laboratory].
+The tool is developed by the [http://www.rosalab.com/ ROSA Laboratory].
 
 [http://andrey-ponomarenko.myopenid.com/ Andrey Ponomarenko] is the leader of this project.
