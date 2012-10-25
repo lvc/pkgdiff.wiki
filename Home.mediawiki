@@ -15,7 +15,7 @@ Read-only access to the latest development version:
 This program is free software. You may use, redistribute and/or modify it under the terms of the [http://www.gnu.org/licenses/ GNU GPL]
 
 == Supported Platforms ==
-GNU/Linux, FreeBSD
+GNU/Linux, FreeBSD, Mac OS X
 
 == System Requirements ==
 * [http://www.perl.org/ Perl 5] (5.8 or newer)
