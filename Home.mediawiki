@@ -3,7 +3,7 @@
 Package Changes Analyzer (pkgdiff) is a tool for analyzing changes in Linux software packages (RPM, DEB, TAR.GZ, etc). The tool is intended for Linux maintainers who are interested in ensuring compatibility of old and new versions of packages.
 
 == Downloads ==
-All releases can be downloaded from [https://github.com/lvc/pkgdiff/downloads this page].
+All releases can be downloaded from [https://github.com/lvc/pkgdiff/releases this page].
 
 Read-only access to the latest development version:
     git clone https://github.com/lvc/pkgdiff.git
