@@ -3,12 +3,10 @@
 Package Changes Analyzer (pkgdiff) is a tool for analyzing changes in Linux software packages (RPM, DEB, TAR.GZ, etc). The tool is intended for Linux maintainers who are interested in ensuring compatibility of old and new versions of packages.
 
 == Downloads ==
-All releases can be downloaded from [https://github.com/pkgdiff/pkgdiff/downloads this page].
-
-Latest release: [https://github.com/pkgdiff/pkgdiff/archive/1.5.tar.gz pkgdiff-1.5.tar.gz]
+All releases can be downloaded from [https://github.com/lvc/pkgdiff/downloads this page].
 
 Read-only access to the latest development version:
-    git clone git://github.com/pkgdiff/pkgdiff
+    git clone https://github.com/lvc/pkgdiff.git
 
 == License ==
 
@@ -47,7 +45,7 @@ The HTML report will be generated to:
 For advanced usage, see output of --help option:
   pkgdiff --help
 
-If you need to analyze a group of packages then you can create an XML-descriptor of this group (<code style="border: dashed 1px gray; background-color: #f0f0f0;">OLD.xml</code> file):
+If you need to analyse a group of packages then you can create an XML-descriptor of this group (<code style="border: dashed 1px gray; background-color: #f0f0f0;">OLD.xml</code> file):
 
   <version>
       2.24.1
@@ -73,18 +71,16 @@ Compare 0.4.1 and 0.8.1 versions of libqb SRPM-packages:
   pkgdiff -old libqb-0.4.1-2.fc15.src.rpm -new libqb-0.8.1-2.fc16.src.rpm  
 
 The HTML report will be generated to:
-pkgdiff_reports/libqb/0.4.1-2.fc15_to_0.8.1-2.fc16/[http://pkgdiff.github.com/pkgdiff/pkgdiff_reports/libqb/0.4.1-2.fc15_to_0.8.1-2.fc16/changes_report.html changes_report.html]
+pkgdiff_reports/libqb/0.4.1-2.fc15_to_0.8.1-2.fc16/[http://lvc.github.com/pkgdiff/pkgdiff_reports/libqb/0.4.1-2.fc15_to_0.8.1-2.fc16/changes_report.html changes_report.html]
 
 Compare 0.10.23 and 0.10.32 versions of gstreamer TXZ-packages:
   pkgdiff -old gstreamer-0.10.23-i486-1.txz -new gstreamer-0.10.32-i486-1.txz
 
 The HTML report will be generated to:
-pkgdiff_reports/gstreamer/0.10.23-i486-1_to_0.10.32-i486-1/[http://pkgdiff.github.com/pkgdiff/pkgdiff_reports/gstreamer/0.10.23-i486-1_to_0.10.32-i486-1/changes_report.html changes_report.html]
+pkgdiff_reports/gstreamer/0.10.23-i486-1_to_0.10.32-i486-1/[http://lvc.github.com/pkgdiff/pkgdiff_reports/gstreamer/0.10.23-i486-1_to_0.10.32-i486-1/changes_report.html changes_report.html]
 
 == Bugs ==
-Please post your bug reports, feature requests and questions to the [https://github.com/pkgdiff/pkgdiff/issues issue tracker].
+Please post your bug reports, feature requests and questions to the [https://github.com/lvc/pkgdiff/issues issue tracker].
 
 == Maintainers ==
-The tool is developed by the [http://www.rosalab.com/ ROSA Laboratory].
-
-[http://andrey-ponomarenko.myopenid.com/ Andrey Ponomarenko] is the leader of this project.
+The tool is developed by [http://www.linkedin.com/pub/andrey-ponomarenko/67/366/818 Andrey Ponomarenko].
