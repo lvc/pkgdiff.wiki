@@ -30,7 +30,7 @@ Suggests:
 The tool is '''ready-to-use''' after extracting the archive.
 
 You can also use a '''Makefile''' to install the tool into the system:
-  sudo perl Makefile.pl --install --prefix=PREFIX [/usr, /usr/local]
+  sudo make install prefix=PREFIX [/usr, /usr/local]
 
 This command will install a  <code style="border: dashed 1px gray; background-color: #f0f0f0;">pkgdiff</code>  program to the <code style="border: dashed 1px gray; background-color: #f0f0f0;">PREFIX/bin</code> system directory and private modules into the <code style="border: dashed 1px gray; background-color: #f0f0f0;">PREFIX/share</code>.
 
