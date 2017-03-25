@@ -24,7 +24,7 @@ GNU/Linux, FreeBSD, Mac OS X
 * [http://rpm.org/ RPM] (rpm2cpio, rpm) for analysis of RPM packages
 * [http://packages.debian.org/squeeze/dpkg DPKG] (dpkg-deb, dpkg) for analysis of DEB packages
 Suggests:
-* [http://ispras.linuxbase.org/index.php/ABI_compliance_checker ABI Compliance Checker] (1.96.7 or newer)
+* [http://https://github.com/lvc/abi-compliance-checker ABI Compliance Checker] (1.96.7 or newer)
 
 == Installation ==
 The tool is '''ready-to-use''' after extracting the archive.
